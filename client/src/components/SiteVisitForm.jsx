@@ -24,7 +24,7 @@ function SiteVisitForm({ propertyType }) {
 
     try {
       const response = await fetch(
-        "https://suncoast-solar-website.onrender.com/?utm_source=chatgpt.com",
+        "https://suncoast-solar-website.onrender.com/api/enquiries",
         {
           method: "POST",
           headers: {
