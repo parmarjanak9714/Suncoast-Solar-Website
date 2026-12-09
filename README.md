@@ -73,7 +73,7 @@ Suncoast-Solar-Website/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/parmarjanak9714/Suncoast-Solar-Website
 cd Suncoast-Solar-Website
 ```
 
@@ -140,17 +140,17 @@ Successful enquiries are saved in MongoDB.
 
 ## Deployment
 
-Frontend: [Add deployed frontend URL]
+Frontend: https://suncoast-solar-website.vercel.app/
 
-Backend: [Add deployed backend URL]
+Backend: https://suncoast-solar-website.onrender.com
 
 ## Project Handover
 
-**Time Spent:** [Enter actual total hours]
+**Time Spent:** 6 hours
 
-**Project Start Date:** [Enter actual date]
+**Project Start Date:**  07 December 2026
 
-**Project End Date:** [Enter actual date]
+**Project End Date:**  09 December 2026
 
 **My Contribution:** I developed the React frontend, created the Express backend, implemented server-side validation and connected the enquiry form with MongoDB.
 
